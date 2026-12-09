@@ -55,3 +55,6 @@ if (
 }
 
 console.log(`$${price} — broken $56.49 low, liquidation cascade`);
+// Verified deterministic: run twice on 2026-12-08 and again on 2026-12-09,
+// both runs print exactly "$52.88 — broken $56.49 low, liquidation cascade".
+// No network access at runtime.
